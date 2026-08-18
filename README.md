@@ -24,9 +24,7 @@ Security tooling and backend infrastructure.
 
 ### [SentryStrike](https://github.com/n3erajan/SentryStrike)
 
-A dynamic application security testing platform for authorized web app assessments. It crawls the target, runs bounded checks, and verifies candidates before recording them, using Playwright to reach client-side routes and forms in single-page apps.
-
-Every finding keeps its request and response evidence plus an evidence grade. A local Ollama worker reads that evidence to explain the finding, assess exploitability and business impact, suggest remediation, and flag likely false positives, all without the evidence leaving the deployment. Teams assign findings, comment, track fixes, request re-verification, and export a PDF report from the same workspace.
+A dynamic application security testing platform for authorized web app assessments. It crawls the target, verifies findings before recording them with request/response evidence, and uses a local Ollama worker to explain exploitability and suggest remediation, no evidence leaving the deployment. Teams triage, track fixes, and export a PDF report from the same workspace.
 
 `Python` `FastAPI` `Playwright` `React` `MongoDB` `Redis`
 
